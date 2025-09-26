@@ -1,0 +1,22 @@
+环境配置 python版本>3.6：
+pip install -r requirements.txt
+
+启动main.py
+
+打包：
+pyinstaller -F -w main.py
+
+===============================
+2025.3.3更新==
+修复浏览器bug
+新增淘宝平台
+新增小红书平台
+
+2025.2.17更新====
+删除网站直播视频
+弹幕不更新
+
+2025.2.16更新====
+新增字段
+1. {'type': 'SystemMessage', 'content': '请关闭google再启动'}
+2. {'type': 'SystemMessage', 'content': '请安装google'}

@@ -1,0 +1,36 @@
+{
+    "server": {
+        "url": "http://localhost:8080/upload",
+        "timeout": 30,
+        "retry_count": 3,
+        "retry_delay": 2
+    },
+    "screenshot": {
+        "save_local": true,
+        "local_directory": "screenshots",
+        "format": "PNG",
+        "quality": 95,
+        "auto_filename": true,
+        "filename_template": "screenshot_{timestamp}.png",
+        "default_delay": 5,
+        "show_countdown": true
+    },
+    "continuous": {
+        "default_interval": 5,
+        "default_count": 0,
+        "max_interval": 3600,
+        "min_interval": 1
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "screenshot.log",
+        "max_size": "10MB",
+        "backup_count": 5
+    },
+    "ui": {
+        "language": "zh-CN",
+        "theme": "default",
+        "show_preview": true,
+        "confirm_before_send": false
+    }
+}

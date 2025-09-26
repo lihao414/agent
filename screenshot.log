@@ -1,0 +1,19 @@
+2025-09-25 15:10:15,888 - INFO - 已加载配置文件: config.json
+2025-09-25 15:10:15,889 - INFO - 创建本地保存目录: screenshots
+2025-09-25 15:10:21,445 - ERROR - 截图失败: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+2025-09-25 15:10:21,445 - ERROR - 截图并发送失败: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+2025-09-25 15:11:33,062 - INFO - 已加载配置文件: config.json
+2025-09-25 15:11:35,894 - INFO - 截取全屏
+2025-09-25 15:11:35,994 - INFO - 截图已保存: screenshots\screenshot_20250925_151135.png
+2025-09-25 15:11:40,114 - ERROR - 网络请求失败: HTTPConnectionPool(host='localhost', port=8080): Max retries exceeded with url: /upload (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001D57980E7B0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+2025-09-25 15:12:47,599 - INFO - 截取全屏
+2025-09-25 15:12:47,656 - INFO - 截图已保存: screenshots\screenshot_20250925_151247.png
+2025-09-25 15:12:49,735 - INFO - 图片发送成功: screenshots\screenshot_20250925_151247.png
+2025-09-25 15:12:49,735 - INFO - 服务器响应: {"filename":"screenshot_20250925_151247.png","message":"\u6587\u4ef6\u4e0a\u4f20\u6210\u529f","original_filename":"screenshot_20250925_151247.png","size":383624,"timestamp":"2025-09-25T15:12:47.670130"}
+
+2025-09-25 15:13:22,286 - INFO - 截取全屏
+2025-09-25 15:13:22,347 - INFO - 截图已保存: screenshots\screenshot_20250925_151322.png
+2025-09-25 15:13:24,419 - INFO - 图片发送成功: screenshots\screenshot_20250925_151322.png
+2025-09-25 15:13:24,419 - INFO - 服务器响应: {"filename":"screenshot_20250925_151322.png","message":"\u6587\u4ef6\u4e0a\u4f20\u6210\u529f","original_filename":"screenshot_20250925_151322.png","size":467140,"timestamp":"2025-09-25T15:13:22.357298"}
+
+2025-09-25 15:20:02,835 - INFO - 已加载配置文件: config.json
